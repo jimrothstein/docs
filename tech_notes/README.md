@@ -4,6 +4,7 @@ description:  Render *.qmd, embed *.typ
 last update:  8/30/2026
 ---
 
+110_simple_cheat.md
 
 ## Authority
 - Generally, use *.qmd* for single source of truth.

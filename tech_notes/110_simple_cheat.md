@@ -6,6 +6,23 @@ USAGE:  Should appear correct in github\
 in Typst:   use read()
 
 
+### .ipynb -> .qmd
+quarto convert <file>.ipynb    # returns new *.qmd file
+### .md -> .qmd   (README.md)
+
+*.qmd should be TRUTH
+
+- .md needs:   title: description:
+- .qmd needs: 
+```
+title: "260_typst_cheat.qmd "
+author: "JR"
+date: today 
+editor:
+  markdown: 
+    wrap: 72
+```
+
 ### adb
   - use "adb -d" not "adb"
   - adb --help
@@ -108,6 +125,8 @@ Edit/save/commit/push
 - git checkout <SHA>             # detached HEAD, git checkout - to return
 
 - git show <commit>:<file>       # no detached HEAD, just prints file content
+- git show <SHA>
+- git show HEAD @{yesterday}   check !
 
 $ git checkout master             (1)    now on branch 'master'
 $ git checkout master~2 Makefile  (2)    replace Makefile with version 2 commits back
@@ -199,7 +218,6 @@ To find class of a window, in shell type: (WM_CLASS is literal, type as it is)
 
 ```
 ### python, uv - pain in ...
-- simplest:   use positron, do what it says, including environment
 - use uv, not pip, 
 - avoid "uv pip" - use uv alone
 
@@ -267,3 +285,7 @@ l = (a,b)                       # list
 for e in $l[@]; echo $e         # echo all
 
 ```
+### Kill
+- pkill -f <calibre> or zombie programs
+- lsof -i :8000    # what is using port 8000
+- ps aux | grep ....

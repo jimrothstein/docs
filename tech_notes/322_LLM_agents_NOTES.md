@@ -4,41 +4,99 @@ description: "This *.md:   operational notes, tools, websites   - no theory here
 ---
 
 
-### Things to finish, follow-up
-
 #### Video:
-* (@29:08) Intro to Agents (intro level; Stanford):  <https://www.youtube.com/watch?v=DGI4vucR71w> 
-* ML:  b/c explains python code (Aaruhs) <https://youtu.be/6ZTVp70Mf5s?list=PLbcglKxZP5PN24k_s_a4QlTR_FSZ7HON3>
 
 #### Code:
-* python: build NN:  https://github.com/rodmarkun/SmolML/tree/main/smolml/models/nn 
 
-#### Read
 
+NN - python: build NN:  https://github.com/rodmarkun/SmolML/tree/main/smolml/models/nn 
+
+polars Read User Guide https://docs.pola.rs/user-guide/concepts/data-types-and-structures/  
+
+pytorch - video, python, LLM, Chollet's book  - (MLT ai) https://www.youtube.com/watch?v=ZLgOIr_AkuQ&t=1173s 
+pytorch - has tutorial (<https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html>)  
+pytorch - free day camp  https://youtu.be/V_xro1bcAuA?si=HVHV2IhUW-ALzJGc  
+pytorch - Learn PyTorch (Daniel Bourke) (book: https://www.learnpytorch.io/)  
+pytorch - video, obyte:
+
+pytorch - READ - Raschka intro
+
+
+
+Attention, Transfomers, ...
+- find something lower level than this: https://www.linkedin.com/pulse/inside-transformer-block-ravi-krishna-d-ulvwe/
+1. Try, Stanford undergrad book: https://web.stanford.edu/~jurafsky/slp3/ed3book_aug26.pdf
+2. Machines That Think (manning)
+
+
+Raschka:
+1. His faq, guidebooks: https://sebastianraschka.com/faq/
+pytorch, LLM, Raschka:  https://github.com/rasbt/LLMs-from-scratch/tree/main
+
+LLM, self-attention, words in sentence - intuition https://www.youtube.com/watch?v=JkpoO1jIjp0
+LLM, Raschka: https://www.youtube.com/playlist?list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11
+LLM, pytorch, Reasoning, Raschka: https://www.youtube.com/playlist?list=PLfrHAQCRxtUs  (good)
+
+sci-kit ML:  b/c good, explains python code (Aaruhs) <https://youtu.be/6ZTVp70Mf5s?list=PLbcglKxZP5PN24k_s_a4QlTR_FSZ7HON3>
+Posit Videos:
+
+- Shiny,LLM builds dashboard, evaluates several models; inspect (python), vitals (R) - video https://www.youtube.com/watch?v=uKmvW9KSIdk&list=PLbcglKxZP5PO-TktNs849mfbjY5UeWnoo&index=22 (Karan G.) 
+
+- Shiny LLM, Posit LLM (Dan Chen) creates shiny; then walk through  the app https://www.youtube.com/watch?v=QsmPw8OJlrQ&t=919s 
+
+
+#### Books
+- [ ] Book, some MCP, chatlas .... https://ubc-mds.github.io/DSCI_532_vis-2_book/
+- [ ] Tool Calling, LLM, MCP, code examples .... https://jcheng5.github.io/llm-quickstart/quickstart.html#/how-it-works
+- Goodfellow: https://www.deeplearningbook.org/contents/mlp.html
 * Diesenroth <https://mml-book.github.io/book/mml-book.pdf>
 * LLM:   https://visionbook.mit.edu/
 * Hagan   textbook: NNDesign book (author of many titles in this space) https://github.com/NNDesignDeepLearning/NNDesignDeepLearning/tree/master \
-2 books, get chapter pdfs from github
+* Mnielson [ [neural][ http://neuralnetworksanddeeplearning.com/chap1.html]] :read:
+- on-line LLM textbook, many details: https://aiengineeringfromscratch.com/
+- how NN learns (diagram) https://www.reddit.com/r/neuralnetworks/s/qoMxTfnThG
+
+
+#### Books + hands-on
+python, multiple lessons, build each piece, tokenizer, transformer, harness .... 
+- github: https://github.com/rohitg00/ai-engineering-from-scratch  Lot of material !
+- text https://aiengineeringfromscratch.com/learn/transformers-deep-dive/self-attention-from-scratch
+
+### To-do (look good, not yet reviewed)
+- Luis, intution behind NN: https://youtu.be/3THzlSIzfug?si=AbbuwGe8xWhY2HNA
+- another intro NN text: https://github.com/raiyanyahya/how-to-train-your-gpt
+- oregon state, nice intro to NN https://web.engr.oregonstate.edu/~huanlian/teaching/ML/2026fall/
+- MAY BE GOOD:  looks nice, but 10 years old! http://ciml.info/
+- by category, book: https://github.com/MarcosSete/awesome-free-ai-books
+- above, examine the graph category
+
+#### more concepts, ideas
+
+agents - (@29:08) Intro to Agents (intro level; Stanford):  <https://www.youtube.com/watch?v=DGI4vucR71w> 
+
+LLM, Stanford, intro, ideas & concepts https://www.youtube.com/playlist?list=PLakGfbKCei80
+  -  cheat sheet: https://cme295.stanford.edu/cheatsheet/
+
+
+#### DT
+- Decision Tree, concept - video - https://www.youtube.com/watch?v=E4HFVAjhQWQ   (U of Waterloo - insightful teacher !)
+  - video: math.monk
+  - Stanford
+  - stat quest
 
 
 
-###  Chron
-Nov 7, 2026 - use npx; intstall posit-dev/skills;  video - Learn PyTorch (Daniel Bourke) (book: https://www.learnpytorch.io/)
+#### math videos
+convolution result when signal hits series of infintestimal impulse functions
+https://www.youtube.com/watch?v=x3Fdd6V_Hok
+#### Read
 
 
 ### LEARN (above average!)
-* Simon Willison writes how he uses [LLM models](https://simonwillison.net/2026/Mar/30/mr-chatterbox/)
+* Simon Willis on writes how he uses [LLM models](https://simonwillison.net/2026/Mar/30/mr-chatterbox/)
 * Blog with very clear explanations & [background](https://blog.apify.com/mcp-a2a-agentic-internet/)
 
 
-### 27 AUG 2026
-- Bloggers
-    Andrew Heiss 
-    S. Raschka
-    Emil Huitfeldt
-
-pytorch - has tutorial (<https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html>)
-pytorch - free day camp  https://youtu.be/V_xro1bcAuA?si=HVHV2IhUW-ALzJGc
 
 
 ### 09 AUG 2026
@@ -58,14 +116,12 @@ https://www.kaggle.com/code/dansbecker/how-models-work
 * Karpathy https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ&index=1
 * Karpathy Playlists https://www.youtube.com/playlist?list=PLAqhIrjkxbuW9U8-vZ_s_cjKPT_FqRStI 
 * AI Books (free) <https://github.com/MarcosSete/awesome-free-ai-books>
-* Mnielson [ [neural][ http://neuralnetworksanddeeplearning.com/chap1.html]] :read:
 * TODO Patterns Hardt & Recht :read:
 * Kim, S.... <https://skim.math.msstate.edu/LectureNotes/Machine_Learning_Lecture.pdf> (python - see Ch2, good, but also need numerical examples ) :read: 
 * Mohamed AAZI - good, but lost the lin  :read:
 * Geeks4Geeks : scikit  :read:
 * Bagging:  Classifier (0,1)  Bootstramp original sample; but each with only 1 or 2 features (sampled) from all features (ex: ageron, 05-decison-trees)
 * Ng, Andrew et al:  many videos: https://www.deeplearning.ai/courses
-* Hagan   NNDesign book (author of many titles in this space) https://github.com/NNDesignDeepLearning/NNDesignDeepLearning/tree/master
 
 ### Colab
 
@@ -111,7 +167,7 @@ Chris Brown: setup in R, ellmer, copilot, openRouter...
 - https://www.seascapemodels.org/R-llm-workshop/
 - https://www.seascapemodels.org/AI-assistants-for-scientific-coding/
 
-- Large LLMs book (@ 2/1/2025): <https://luisdva.github.io/llmsr-book/before-start.html>
+
 - ellmer <https://github.com/tidyverse/ellmer/>
 
 - blog, articles, https://sebastianraschka.com/ 
@@ -129,8 +185,6 @@ https://cameronrwolfe.substack.com/p/agentic-rl
 
 
 #### from scratch
-python, multiple lessons, build each piece, tokenizer, transformer, harness .... 
-- https://github.com/rohitg00/ai-engineering-from-scratch  Lot of material !
 
 
   Cameron Wolfe:explains  https://cameronrwolfe.substack.com/p/ai-agents
@@ -369,3 +423,17 @@ Yes—**technically, it is the HTTP/“remote-style” transport** even when bot
 - Suppose we want to do "separation", say of cats/dogs (or n categories) - if linear separation fails.
 - Bend space: TODO Somehow convert entire space to weird, n-dimensions such that  we can find a "direction" leading to greater probability of "dog", and a separate direction leading to greater probability of "cat"
 - This is not a binary cut (dog| no dog),  run through sigmoid (or softmax) to normalize (0-1) as probability.
+
+
+### Platforms (lots of RAM, data, LLM,...)
+- Snowflake
+- Databricks  (has free tier)
+- Google Big Query
+- Amazon Red Shift
+- duckDB (runs local)
+
+### Hardware
+- CPU 
+- CUDA (Nivida) - Write python code to this format; chip-independent (read: https://docs.nvidia.com/cuda/cuda-programming-guide/index.html)
+- GPU
+- MPS  (Apple)

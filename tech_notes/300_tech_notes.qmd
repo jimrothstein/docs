@@ -13,6 +13,10 @@ description: Variety of misc tech notes
 ### 2026_eReader_notes
 ```
 - requirements and options:  2026_eReader_requirements.md
+- 11/2026 - Boox Go 10.3 Go Gen 1
+- no frontlight (ok - no read in dark)
+- DPI 300 (better than 227 for math)
+- Android 12 (released 2024)
 ```
 ### literal print
 ```console

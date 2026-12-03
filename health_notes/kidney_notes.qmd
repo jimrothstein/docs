@@ -31,6 +31,7 @@
 * Walker, MacKenzie "Coping With Kidney Disease" (Eugene Lib: 616.61)
 - very low protein diet (as measured by urine protein, urea ...)
 - *must* use supplemental amino acid;  plus regulate bp and labs.
+- Moderately Increased Albuminuria  (old:  microalbuminuria (https://en.wikipedia.org/wiki/Microalbuminuria)
 
 ### **Heading Level 3, for letters**
 
