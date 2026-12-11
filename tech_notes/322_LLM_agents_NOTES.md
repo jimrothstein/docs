@@ -3,13 +3,16 @@ name: 320_LLM_agents_NOTES.md
 description: "This *.md:   operational notes, tools, websites   - no theory here."
 ---
 
+### MCP
+- simplest interaction: LLM, client, server, service (no code) https://www.youtube.com/watch?v=kn6dxL53NkM
 
-#### Video:
+### Shiny
+- Shiny,LLM builds dashboard, evaluates several models; inspect (python), vitals (R) - video https://www.youtube.com/watch?v=uKmvW9KSIdk&list=PLbcglKxZP5PO-TktNs849mfbjY5UeWnoo&index=22 (Karan G.) 
+- Shiny LLM, Posit LLM (Dan Chen) creates shiny; then walk through  the app https://www.youtube.com/watch?v=QsmPw8OJlrQ&t=919s 
+
 
 #### Code:
 
-
-NN - python: build NN:  https://github.com/rodmarkun/SmolML/tree/main/smolml/models/nn 
 
 polars Read User Guide https://docs.pola.rs/user-guide/concepts/data-types-and-structures/  
 
@@ -19,14 +22,23 @@ pytorch - free day camp  https://youtu.be/V_xro1bcAuA?si=HVHV2IhUW-ALzJGc
 pytorch - Learn PyTorch (Daniel Bourke) (book: https://www.learnpytorch.io/)  
 pytorch - video, obyte:
 
-pytorch - READ - Raschka intro
 
+### Deep-Learning
 
+# ideas, lectures
+LLM, Stanford, intro, ideas & concepts https://www.youtube.com/playlist?list=PLakGfbKCei80
+  -  cheat sheet: https://cme295.stanford.edu/cheatsheet/
+
+NN 
+- python: build NN:  https://github.com/rodmarkun/SmolML/tree/main/smolml/models/nn 
 
 Attention, Transfomers, ...
 - find something lower level than this: https://www.linkedin.com/pulse/inside-transformer-block-ravi-krishna-d-ulvwe/
-1. Try, Stanford undergrad book: https://web.stanford.edu/~jurafsky/slp3/ed3book_aug26.pdf
+1. (good) Stanford undergrad book: https://web.stanford.edu/~jurafsky/slp3/ed3book_aug26.pdf
 2. Machines That Think (manning)
+3. looks nice, but 10 years old! http://ciml.info/
+4. LLM:   https://visionbook.mit.edu/
+5. text https://aiengineeringfromscratch.com/learn/transformers-deep-dive/self-attention-from-scratch
 
 
 Raschka:
@@ -40,17 +52,12 @@ LLM, pytorch, Reasoning, Raschka: https://www.youtube.com/playlist?list=PLfrHAQC
 sci-kit ML:  b/c good, explains python code (Aaruhs) <https://youtu.be/6ZTVp70Mf5s?list=PLbcglKxZP5PN24k_s_a4QlTR_FSZ7HON3>
 Posit Videos:
 
-- Shiny,LLM builds dashboard, evaluates several models; inspect (python), vitals (R) - video https://www.youtube.com/watch?v=uKmvW9KSIdk&list=PLbcglKxZP5PO-TktNs849mfbjY5UeWnoo&index=22 (Karan G.) 
-
-- Shiny LLM, Posit LLM (Dan Chen) creates shiny; then walk through  the app https://www.youtube.com/watch?v=QsmPw8OJlrQ&t=919s 
-
 
 #### Books
 - [ ] Book, some MCP, chatlas .... https://ubc-mds.github.io/DSCI_532_vis-2_book/
 - [ ] Tool Calling, LLM, MCP, code examples .... https://jcheng5.github.io/llm-quickstart/quickstart.html#/how-it-works
 - Goodfellow: https://www.deeplearningbook.org/contents/mlp.html
 * Diesenroth <https://mml-book.github.io/book/mml-book.pdf>
-* LLM:   https://visionbook.mit.edu/
 * Hagan   textbook: NNDesign book (author of many titles in this space) https://github.com/NNDesignDeepLearning/NNDesignDeepLearning/tree/master \
 * Mnielson [ [neural][ http://neuralnetworksanddeeplearning.com/chap1.html]] :read:
 - on-line LLM textbook, many details: https://aiengineeringfromscratch.com/
@@ -60,13 +67,11 @@ Posit Videos:
 #### Books + hands-on
 python, multiple lessons, build each piece, tokenizer, transformer, harness .... 
 - github: https://github.com/rohitg00/ai-engineering-from-scratch  Lot of material !
-- text https://aiengineeringfromscratch.com/learn/transformers-deep-dive/self-attention-from-scratch
 
 ### To-do (look good, not yet reviewed)
 - Luis, intution behind NN: https://youtu.be/3THzlSIzfug?si=AbbuwGe8xWhY2HNA
 - another intro NN text: https://github.com/raiyanyahya/how-to-train-your-gpt
 - oregon state, nice intro to NN https://web.engr.oregonstate.edu/~huanlian/teaching/ML/2026fall/
-- MAY BE GOOD:  looks nice, but 10 years old! http://ciml.info/
 - by category, book: https://github.com/MarcosSete/awesome-free-ai-books
 - above, examine the graph category
 
@@ -74,8 +79,6 @@ python, multiple lessons, build each piece, tokenizer, transformer, harness ....
 
 agents - (@29:08) Intro to Agents (intro level; Stanford):  <https://www.youtube.com/watch?v=DGI4vucR71w> 
 
-LLM, Stanford, intro, ideas & concepts https://www.youtube.com/playlist?list=PLakGfbKCei80
-  -  cheat sheet: https://cme295.stanford.edu/cheatsheet/
 
 
 #### DT
@@ -296,13 +299,6 @@ AGENTS
 ORCHESTRATION
 * Sync tools, results, 
 
-### MCP
-* standardizes a protocol for all actions; replaces ad-hoc
-- The user works with assistant (the LLM).   LLM decides next move: needs to query a database, send email, search ... and MCP simplies requests.
-- You *could* write API calls for each server and each call (get/put....).
-- Use MCP as the common denominator:  LLM decides what it needs and which server
-  to call.   Working with MCP, no need to write API calls. MCP has enough to
-  handle calls to many servers.
   
 ### MCP Stack
 - MCP operations:   tools (calls), resources, prompts (to run in LLM)
@@ -313,7 +309,6 @@ ORCHESTRATION
 
 stdio - uses localhost:3000.   This is NOT url, not using an api
 The advantage of MCP is that for remote calls, no longer need to write tedius API code. Much, maybe not all, is hidden from developer
-
 
 
 ### GRAPH RAG

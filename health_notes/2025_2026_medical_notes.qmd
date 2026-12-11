@@ -15,6 +15,7 @@ format: typst
 #show strong: set text(red)
 ```
 
+```
 This is finasteride.
 This is psyllium
 NEED DATE? use M-x org-timestamp
@@ -271,7 +272,7 @@ Gallbladder - sure, add to the list; I think many doctors and wikipedia can do t
 
 Dr. Wang can not solve the key questions (1) and (2).   I trust her to guide, monitor, interprete.   
 
-The very worst time to educate patient and make decisions is late at night, attached to tubes, trying to understand what people are telling me.  Second worst:   post-colonoscopy.
+  * [x] The very worst time to educate patient and make decisions is late at night, attached to tubes, trying to understand what people are telling me.  Second worst:   post-colonoscopy.
 
 Repeating failed colonoscopies, too many doctors, stool tests , "makes no sense clinically" ... is an expensive way to gather info.   Can we do this another way??
 
@@ -380,6 +381,7 @@ Treatment:
 Dr. Z is something else.
 - 2 weeks ago, x-ray from shoulder.  I ask *STILL* asking what xray said.  She talks about physical therapy.
 - statin?  I feel left in the hanging. Why won't she do what she says?  Explain this thinking.
+```
 
 ```{=typst}
 #pagebreak
@@ -540,7 +542,9 @@ differently. *Ketoconazole* directly targets the fungus causing
 dandruff, while selenium sulfide slows down skin cell turnover to
 reduce flaking.
 
-== MRI, Lost paper work <2026-07-10 Fri>
+== MRI, Lost paper work 
+July 10 2026 Fri
+
 - Originally placed in Feb'26 and again May 4 '26,  Ore Imaging **still** does not have.
 - Yesterday, July 9 (or 8th) called, and they want to place a new, 3rd ONE !!
 - What happened to first 2?   Eventually, Regional understands there a problem and will send to ....?
@@ -585,3 +589,88 @@ https://www.perplexity.ai/search/41b7ba1c-b2f0-4e76-b033-aa57822ad986
 - HAD it with this doctor.   Tardy answers (if she answers), need to repeat emails, then need to pin her down.  She is lazy, minimalist (ie not thorough), incomplete answers: certainly not full answers: certainly not full answers.  Cancel appt to discuss concept2 and Oxygen hunger.  Doubt she'll know and only talk about referral.   Or we will wind up discussing Wellbutrin - no, not my time.
 
 - PLAN:  return 100 mg asap, get stable
+
+2026-12-03
+
+
+"Annette calls - yet again"
+- Feb 24 2026 - statins, colesterol
+- May 4, 2026 (missing x-ray?  check rib?)
+- July 10, 2026 mri dr didn't order??  
+- Nov 25, 2026 - wellbutrin, wrong dose !
+
+2026-12-04
+- talk to annette mcFarlin (dir of ambulatary care) (direct: 458-895-0168);  She represents Kaiser, the doctors, not the patient.
+- her job was to warn me that "Are you joking?" and using all CAPS was lacking in respect to doctor.
+- said she had read all the emails  (I don't think so)
+- her job is NOT to see that I got past the medical episode.
+- her job is NOT to check on doctor
+- her job is NOT to take a complaint (says Members Service can and will; why was I told to go the CCO )
+- her job is NOT to agree or disagree that a week to find out medicine is WRONG prescription is concerning re: doctor.
+- her job is NOT to get all the facts
+- her job, at all times, is to point to the patient.    She did agree that always 2 sides; We did agree that Dr. Z and I are not working out.
+- Otherwise, we agreed to disagree.
+- passed me to a new doctor, a DO
+
+- add'n notes: 'not aligned with code of conduct';  complaints?  member services always accepts (direct number: 877-300-9371); told her they sent me to CCO;  how complaints travel?   to Dr boss, La Philips and/or Jessica Loh Filops,  Annette always rec's a copy;  (didn't seem too interested in taking my 'complaint')
+
+
+2026-12-06
+- TB, Tuberculosis  (consumption)
+- latent:  you've got it, but inactive b/c white blood cells surround it (tubules ?)
+- waxy cell surface is not easy to break; white blood cells can't kill it
+- 5-10% can become active
+- poverty disease;  poorly nourished, malnourished, compromised immune system
+- skin test works b/c body has already seen virus and responds, ie discolored rash
+- To kill:  5-7 pills x 6-9 months 
+- 
+
+
+```{=typst}
+
+#pagebreak()
+
+December 11, 2026 
+
+== Checklist for Dr. K
+
+[ ] *Sleep Apnea:*  \
+    - Unsure how to proceed.  
+    - portable, CPAP (sea-pap) seems less hassle - if exists \
+    - Oral device requires various adjustments, issues with mouthguard (grinding) \
+
+[ ] *Osteoperosis:* time for 2nd influsion?  
+
+[ ] *Statin:* 
+    -  completely confused.   
+    -  (Do Dr. Z's notes make sense to you?   Not to me)  
+
+[ ] *benign BHP (20+ years):*  
+ -     getting worse, options? 
+
+[ ] *Skin issues:* (under dermatology care),   
+    - esp psoriasis. Worsening.
+    - (new) arm rash
+
+[ ] *MRI, pancreas: *
+-         numerous cysts (stable); but confused last result
+
+[ ] *Wellbutrin:*  \
+    - failed attempt to stop (wrong prescription !!!???)  
+    - Review: benefits/risks of long-term use (decades) of prescriptions.
+
+[ ] *Kidney function:* (under nephrology care). \
+      Watch BP, diet, fluids, ...  24-hour urine (twice per year)  
+
+[ ] *gallbladder:*  
+    - stones, never problem, EXCEPT colonoscopy + hospitalization Nov 2025  
+    - How to keep gallbladder content?
+
+[ ] *Latent TB:*  
+    - latest recommendation ? \
+
+[ ] *Rib, lower back  (to my right of spine).*  
+ -     Broken (?) 25 years ago.  
+ -     March '26 shoved to ground; intense pain a few days later (4 months? to recover)
+
+```
