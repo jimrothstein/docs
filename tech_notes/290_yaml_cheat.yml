@@ -17,3 +17,6 @@ folded_style: >
 
       'More-indented' lines keep their newlines, too -
       this text will appear over two lines.
+  line 1
+  line 2
+  line 3
