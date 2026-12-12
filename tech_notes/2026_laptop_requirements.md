@@ -1,13 +1,23 @@
+## Goal:   purchase used lenovo laptop for python, R, LLM coding
+
+### Criteria
+- AMD chips
+- must support Linux (Debian), including any bios or firmware issues
+- must have ready availability in used market
+- prefer RAM to be 32MB, either installed or easily upgradeable
+- example of preferred used laptop:  Lenovo T14s Gen3, AMD Ryzen
+- also possible choice:  Lenovo P14s
+- hope for: Thunderbolt to attach external GPU (future option)
+- 14" screen is fine.
+- no special weight or battery needs
+- Storage: 256GB or 512GB, no other special needs
+
 # Compare Lenovo T14s Generation 3 laptop models, Rank Best to last
 
 For your R/Python coding and light local-LLM use, my **ranking** is: AMD Ryzen 7 first, AMD Ryzen 5 second, then Intel configurations. This is a buying-preference ranking at comparable RAM, condition, and price—not a claim that AMD wins every benchmark. The tested Ryzen 7 model excelled in sustained multicore work, while Intel did better in some single-core tasks.[^1_1]
 
 
-## Now, HP Elite 845 G7/ AMD Ryzen 7 PRO 4750U/ 16GB/256GB
-
-## Questions:
-- Compare USB 4.0 vs Thunderbolt and benefits (if any)
-- P14s - any issues?
+## Now I have:  HP Elite 845 G7/ AMD Ryzen 7 PRO 4750U/ 16GB/256GB
 
 ## T14s Gen 3: best to last
 
@@ -33,6 +43,10 @@ For your purchase, I would prioritize:
 4. SSD capacity—the machine has a separate M.2 2280 SSD slot.[^1_3][^1_2]
 
 Consequently, my preference would be a Ryzen 5 / 32 GB over a Ryzen 7 / 16 GB if memory capacity is the limiting factor in your work.
+
+## Thunderbolt vs USB4 (or USB 3.2 gen2)
+
+Thunderbolt is the better port on a Linux laptop if you need fast storage, eGPUs, docks or multiple high-resolution displays. A good USB4 or USB 3.2 Gen 2 USB-C port covers most everyday use for less money. Thunderbolt is not a separate connector. It uses the USB-C shape, so two ports that look identical can behave very differently.
 
 ## Configuration to look for
 
@@ -93,7 +107,7 @@ For your Debian, R/Python coding, and light local-LLM use, the P14s Gen 3 AMD ha
 
 Battery capacity alone does not establish actual runtime: screen, power settings, workload, and the condition of a used battery also matter.[^2_7]
 
-## What is not a disadvantage
+## What is not a P14s disadvantage
 
 - No special RAM penalty: both have soldered LPDDR5-6400 RAM with no expansion slots, up to 32 GB. The AMD P14s does not offer the RAM-upgrade advantage sometimes associated with workstation models.[^2_2][^2_3]
 - No automatic coding-performance penalty: the CPU families and memory specifications overlap. Actual sustained performance can differ with cooling and power settings, but those specifications do not justify calling the P14s slower.[^2_3][^2_1]
@@ -204,7 +218,7 @@ Strategy: buy a **16 GB** L14/Framework and add a 16 GB stick — much easier th
 
 ---
 
-# T14s Gen 3 Intel ranking, and what you lose vs Ryzen (researched 2026-11-05)
+# T14s Gen 3 Intel ranking (and what you lose vs AMD Ryzen) (researched 2026-11-05)
 
 Context: Ryzen 7/5 T14s Gen 3 units are scarce used; Intel units are plentiful. This section ranks the Intel configurations on their own merits for Debian, R/Python coding, and light local-LLM use, assuming RAM, screen, price, and condition are comparable. Benchmark figures below are from the NotebookCheck test units (R7 PRO 6850U T14s G3 vs i5-1235U T14s G3, with i7-1265U and i7-1260P data from same-chassis siblings).[^3_1][^3_2]
 
@@ -235,7 +249,7 @@ Not a loss: AVX-512 — neither chip has it usable (Alder Lake ships it fused-of
 - **Two full Thunderbolt 4 ports** (AMD has one USB4 + one USB-C 3.2 Gen 2). TB4 ⊇ USB4, so this is strictly better connectivity; NotebookCheck verified Thunderbolt docks and even a TB eGPU run on both machines. If a TB dock matters to your desk, this partially offsets the ranking.[^3_1][^3_2]
 - Higher single-core (+11–20% Cinebench R23 SC), Quick Sync media engine (excellent VAAPI on Linux), and a much larger used supply.
 
-## Buying rules if Intel
+## Buying rules if choose Intel
 
 1. Prefer **i7-1265U/1255U** when RAM/price are comparable; i5-1235U/1245U is fine when cheaper.
 2. **Only buy LPDDR5-6400 listings** — DDR4-3200 units sacrifice iGPU and bandwidth; verify in the listing's Memory field.

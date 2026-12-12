@@ -1,5 +1,7 @@
 # REF: https://learnxinyminutes.com/yaml/
+# video: https://www.youtube.com/watch?v=BEki_rsWu4E
 #
+# GOAL:   create VALID yaml
 literal_block: |
   This entire block of text will be the value of the 'literal_block' key,
   with line breaks being preserved.
@@ -17,6 +19,14 @@ folded_style: >
 
       'More-indented' lines keep their newlines, too -
       this text will appear over two lines.
+
+sentence: >
+  May appear to be broken up,
+  but when compiled will become one
+  long string.
+
+literal: |
   line 1
   line 2
   line 3
+  line 4
