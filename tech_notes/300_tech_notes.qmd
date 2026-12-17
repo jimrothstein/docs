@@ -9,6 +9,7 @@ description: Variety of misc tech notes
 ```
 - Replace HP Elitebook  845 Gen 8
 - requirements and options:  2026_laptop_requirements.md
+- mouse problem?  see entry below (HP mouse ...)
 ```
 ### 2026_eReader_notes
 ```
@@ -207,6 +208,15 @@ Haskell working hard on  data science; tutorials... cloud based GUI
 - sudo dmesg
 - sudo journalctr -b 
 - secureddisplay? LOAD_TA(0x1)
+
+Dec 2026 NOTE:  repeated mouse problems (migrates to upper left and remains)
+
+- LLM troubleshoots
+- turns off touchscreen (I do not use)
+- AND, adjusts certain parameters
+- ~f.sh # turns off touchscreen
+- ~f.sh --undo  # turns on touchscreen
+- IF PROBLEM RETURNS, run and show to LLM:   sudo python3 /tmp/opencode/inputscrean.py 20  > output.txt
 
 ### Hardware
 23 DEC 2024 - wireless mouse, $10, bestbuy, M220 logitech, 18 month

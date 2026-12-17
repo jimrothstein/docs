@@ -3,8 +3,16 @@ name: 320_LLM_agents_NOTES.md
 description: "This *.md:   operational notes, tools, websites   - no theory here."
 ---
 
-### MCP
+### MCP (see also 333_mcp_docs.md)
 - simplest interaction: LLM, client, server, service (no code) https://www.youtube.com/watch?v=kn6dxL53NkM
+- DOCS/ examples/code https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture 
+- BEST:  python SDK for mcp https://py.sdk.modelcontextprotocol.io/get-started/
+- Best video:  uses npx, explains pieces in mcp client/server, host https://www.youtube.com/watch?v=39XYm3o74VM
+- @mcp.tool() Decorator: one function can be input to another.  With decorator, the function mcp.tool() (defined elsewhere), accepts new function as argument (defined immediately following decorator).
+SEE https://www.w3schools.com/python/python_decorators.asp
+
+- fastAPI, mcp - video walks through basic steps https://www.youtube.com/watch?v=2hwrxAbw-9Y   curl to query server
+
 
 ### Shiny
 - Shiny,LLM builds dashboard, evaluates several models; inspect (python), vitals (R) - video https://www.youtube.com/watch?v=uKmvW9KSIdk&list=PLbcglKxZP5PO-TktNs849mfbjY5UeWnoo&index=22 (Karan G.) 
@@ -97,7 +105,6 @@ https://www.youtube.com/watch?v=x3Fdd6V_Hok
 
 ### LEARN (above average!)
 * Simon Willis on writes how he uses [LLM models](https://simonwillison.net/2026/Mar/30/mr-chatterbox/)
-* Blog with very clear explanations & [background](https://blog.apify.com/mcp-a2a-agentic-internet/)
 
 
 
@@ -326,9 +333,7 @@ client and server. The standard transports are **stdio** for local servers and
 
 **127.0.0.1** is not web address.  It is an endpoint. 
 
-## The core distinction
-
-Think of the protocol stack like this:
+Think of the MCP protocol stack like this:
 
 ```text
 MCP operation:    tools/call, resources/read, initialize, ...
@@ -337,7 +342,7 @@ Transport:        stdio  OR  Streamable HTTP
 Underlying I/O:   process pipes OR HTTP/TCP/TLS
 ```
 
-So an MCP client might send a conceptual request such as:
+So an MCP client might send a conceptual request such as: (is this a tool call?)
 
 ```json
 {
@@ -414,6 +419,7 @@ Yes—**technically, it is the HTTP/“remote-style” transport** even when bot
 
 ### LLM and tokens
 - zwolf25/token mining/efficiency https://github.com/zwolf25/tokenminning
+
 ## What does a neural network do (concepts)
 - Suppose we want to do "separation", say of cats/dogs (or n categories) - if linear separation fails.
 - Bend space: TODO Somehow convert entire space to weird, n-dimensions such that  we can find a "direction" leading to greater probability of "dog", and a separate direction leading to greater probability of "cat"
